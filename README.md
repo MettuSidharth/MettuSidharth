@@ -23,7 +23,15 @@ I'm a third-year B.Tech student in Computer Science and Engineering (AI & ML) at
 | [**EmoRemind**](https://github.com/MettuSidharth/EmoRemind) | Mobile reminder prototype exploring personalized motivation, voice interaction and local persistence. |
 <!-- selected-projects:end -->
 
-I document reproducible experiments, trade-offs and known limitations in the project repositories. Some builds are AI-assisted; the code, demos and evaluation notes show what was actually implemented and measured.
+### Start with the evidence
+
+| Explore | Where to look |
+| :--- | :--- |
+| Algorithmic depth | [LedgerMatch's graph-matching implementation and benchmark](https://github.com/MettuSidharth/LedgerMatch#distinguishing-engineering-feature-graph-based-reconciliation) |
+| Computer vision | [Tracking output and dashboard](https://github.com/MettuSidharth/TrafficIntelligence#-project-showcase) |
+| Engineering trade-offs | [Tracking evaluation and limitations](https://github.com/MettuSidharth/TrafficIntelligence#-evaluation) |
+
+The project repositories document reproducible experiments and known limitations. Some builds are AI-assisted; the code, demos and evaluation notes distinguish what was implemented from what was measured.
 
 ## Highlights
 
