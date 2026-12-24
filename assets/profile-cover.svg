@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="310" viewBox="0 0 960 310" role="img" aria-labelledby="title desc">
+<title id="title">Siddharth Mettu — applied AI and software engineering</title><desc id="desc">Warm dark editorial cover with a network connected to a code terminal and a small amber status light.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#2c2926"/><stop offset="1" stop-color="#181d1b"/></linearGradient><radialGradient id="halo"><stop stop-color="#bfcbb3" stop-opacity=".15"/><stop offset="1" stop-color="#24312a" stop-opacity="0"/></radialGradient><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#f2dfb3" stroke-opacity=".05"/></pattern></defs>
+<rect width="960" height="310" rx="16" fill="url(#bg)"/><rect x="1" y="1" width="958" height="308" rx="15" fill="none" stroke="#7b7164" stroke-opacity=".55"/><rect width="960" height="264" rx="16" fill="url(#grid)"/>
+<ellipse cx="720" cy="128" rx="240" ry="160" fill="url(#halo)"/><g font-family="Arial, Helvetica, sans-serif">
+<circle cx="47" cy="43" r="4.5" fill="#dec78e"/><text x="63" y="49" fill="#d6c9b1" font-size="14" font-weight="600" letter-spacing="2.6">ENGINEERING NOTES / INDIA</text>
+<text x="40" y="115" fill="#f9f3e8" font-size="62" font-weight="700" letter-spacing="-3.4">Siddharth</text>
+<text x="40" y="179" fill="#ead18e" font-size="62" font-weight="700" letter-spacing="-3.7">Mettu.</text>
+<text x="43" y="223" fill="#e5dbc5" font-size="20" font-weight="400">Applied AI · Software engineering</text>
+</g>
+<g transform="translate(550 33)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<rect x="1" y="1" width="370" height="197" rx="15" fill="#1f2522" stroke="#b4aa8d" stroke-opacity=".4"/>
+<path d="M1 35H370" stroke="#a99f85" stroke-opacity=".35"/><g fill="#b9a97b" opacity=".85"><circle cx="17" cy="18" r="3"/><circle cx="28" cy="18" r="3"/><circle cx="39" cy="18" r="3"/></g>
+<text x="58" y="22" stroke="none" fill="#e2d9c7" font-size="12" font-family="monospace">problem → prototype → proof</text>
+<g stroke="#9eb4a3" opacity=".65" stroke-width="1.3"><path d="M42 64L98 53 153 84 208 56 268 86 320 62M42 64L79 117 134 106 153 84 194 124 268 86 321 139M98 53L134 106 208 56 194 124 260 148 321 139M42 151L79 117 134 148 194 124 208 56M134 148L194 124 260 148 268 86M320 62L321 139"/></g>
+<g fill="#c6dbcc" stroke="none"><circle cx="42" cy="64" r="4"/><circle cx="98" cy="53" r="3"/><circle cx="153" cy="84" r="5"/><circle cx="208" cy="56" r="3"/><circle cx="268" cy="86" r="4"/><circle cx="320" cy="62" r="3"/><circle cx="42" cy="151" r="3"/><circle cx="79" cy="117" r="4"/><circle cx="134" cy="106" r="3"/><circle cx="134" cy="148" r="4"/><circle cx="194" cy="124" r="4"/><circle cx="260" cy="148" r="4"/><circle cx="321" cy="139" r="5"/></g>
+<path d="M42 64L79 117 134 106 194 124 268 86 321 139" stroke="#eadd9b" stroke-width="2.3" stroke-dasharray="420"><animate attributeName="stroke-dashoffset" from="420" to="0" dur="1.65s" fill="freeze"/></path><circle cx="194" cy="124" r="6" fill="#ead18e" stroke="#292922" stroke-width="2"/>
+<text x="17" y="181" font-family="monospace" font-size="12" stroke="none" fill="#bfcabd">build / measure / iterate</text>
+</g><path d="M40 253H920" stroke="#a99f85" stroke-opacity=".35"/><g font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="600" letter-spacing=".2"><circle cx="47" cy="281" r="4.5" fill="#a8cbb0"/><text x="60" y="286" fill="#efeadf">APPLIED AI</text><text x="307" y="286" fill="#c5c8bb">ALGORITHMS</text><text x="510" y="286" fill="#e6cd89">BACKEND</text><text x="716" y="286" fill="#efeadf">EVALUATION</text><path d="M876 274l11 11m0-11v11h-11" stroke="#e6cd89" stroke-width="1.7" fill="none"/></g></svg>
