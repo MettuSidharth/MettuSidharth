@@ -2,6 +2,8 @@
 
 I'm a third-year B.Tech student in Computer Science and Engineering (AI & ML) at BVRIT, graduating in 2028. I enjoy turning messy problems into working Python software, testing how it behaves, and learning why a solution fails.
 
+**CGPA: 9.08 / 10** · Open to AI/ML and software engineering internships.
+
 **Currently exploring:** applied AI, Telugu-English voice agents, reliable LLM applications, algorithms, and backend engineering.
 
 ## Technical toolkit
