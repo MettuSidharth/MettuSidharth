@@ -1,4 +1,8 @@
-![Siddharth Mettu — Applied AI and software engineering](assets/profile-cover.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/MettuSidharth/MettuSidharth/raw/main/assets/profile-cover.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://github.com/MettuSidharth/MettuSidharth/raw/main/assets/profile-cover-light.svg">
+  <img alt="Siddharth Mettu — Applied AI and software engineering" src="https://github.com/MettuSidharth/MettuSidharth/raw/main/assets/profile-cover-light.svg">
+</picture>
 
 I'm a third-year B.Tech student in Computer Science and Engineering (AI & ML) at BVRIT, graduating in 2028. I enjoy turning messy problems into working Python software, testing how it behaves, and learning why a solution fails.
 
@@ -8,7 +12,11 @@ I'm a third-year B.Tech student in Computer Science and Engineering (AI & ML) at
 
 ## Technical toolkit
 
-![Technical toolkit: Python, SQL, data structures and algorithms; PyTorch, OpenCV, YOLO, LLMs, RAG, FAISS, FastAPI, Flask, SQLite, Git, GitHub, REST and JSON; growing HTML/CSS, voice agents and LLM evaluation](assets/technical-toolkit.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/MettuSidharth/MettuSidharth/raw/main/assets/technical-toolkit.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://github.com/MettuSidharth/MettuSidharth/raw/main/assets/technical-toolkit-light.svg">
+  <img alt="Technical toolkit: Python, SQL, data structures and algorithms; PyTorch, OpenCV, YOLO, LLMs, RAG, FAISS, FastAPI, Flask, SQLite, Git, GitHub, REST and JSON; growing HTML/CSS, voice agents and LLM evaluation" src="https://github.com/MettuSidharth/MettuSidharth/raw/main/assets/technical-toolkit-light.svg">
+</picture>
 
 - **Core:** `Python` · `SQL` · `Data structures & algorithms`
 - **Applied in projects:** `Machine learning` · `Computer vision` · `PyTorch` · `OpenCV` · `YOLOv8` · `LLM APIs` · `RAG` · `FAISS` · `FastAPI` · `Flask` · `SQLite` · `Git / GitHub` · `REST / JSON`
@@ -26,6 +34,8 @@ I'm a third-year B.Tech student in Computer Science and Engineering (AI & ML) at
 <!-- selected-projects:end -->
 
 ### Start with the evidence
+
+**LedgerMatch automated tests:** [![Tests](https://github.com/MettuSidharth/LedgerMatch/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/MettuSidharth/LedgerMatch/actions/workflows/ci.yml) · Windows and Linux, Python 3.10 / 3.12.
 
 | Explore | Where to look |
 | :--- | :--- |
