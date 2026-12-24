@@ -1,4 +1,4 @@
-![Siddharth Mettu — Applied AI and software engineering](assets/profile-header.svg)
+![Siddharth Mettu — Applied AI and software engineering](assets/profile-cover.svg)
 
 I'm a third-year B.Tech student in Computer Science and Engineering (AI & ML) at BVRIT, graduating in 2028. I enjoy turning messy problems into working Python software, testing how it behaves, and learning why a solution fails.
 
@@ -6,7 +6,7 @@ I'm a third-year B.Tech student in Computer Science and Engineering (AI & ML) at
 
 ## Technical toolkit
 
-![Technical toolkit: Python, SQL, data structures and algorithms; PyTorch, OpenCV, YOLO, LLMs, RAG, FAISS, FastAPI, Flask, SQLite, Git, GitHub, REST and JSON; growing HTML/CSS, voice agents and LLM evaluation](assets/skill-map.svg)
+![Technical toolkit: Python, SQL, data structures and algorithms; PyTorch, OpenCV, YOLO, LLMs, RAG, FAISS, FastAPI, Flask, SQLite, Git, GitHub, REST and JSON; growing HTML/CSS, voice agents and LLM evaluation](assets/technical-toolkit.svg)
 
 - **Core:** `Python` · `SQL` · `Data structures & algorithms`
 - **Applied in projects:** `Machine learning` · `Computer vision` · `PyTorch` · `OpenCV` · `YOLOv8` · `LLM APIs` · `RAG` · `FAISS` · `FastAPI` · `Flask` · `SQLite` · `Git / GitHub` · `REST / JSON`
