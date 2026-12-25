@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/MettuSidharth/MettuSidharth/raw/main/assets/profile-cover.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://github.com/MettuSidharth/MettuSidharth/raw/main/assets/profile-cover-light.svg">
-  <img alt="Siddharth Mettu — Applied AI and software engineering" src="https://github.com/MettuSidharth/MettuSidharth/raw/main/assets/profile-cover-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/MettuSidharth/MettuSidharth/raw/main/assets/profile-cover.svg?v=2">
+  <source media="(prefers-color-scheme: light)" srcset="https://github.com/MettuSidharth/MettuSidharth/raw/main/assets/profile-cover-light.svg?v=2">
+  <img alt="Siddharth Mettu — Applied AI and software engineering" src="https://github.com/MettuSidharth/MettuSidharth/raw/main/assets/profile-cover-light.svg?v=2">
 </picture>
 
 I'm a third-year B.Tech student in Computer Science and Engineering (AI & ML) at BVRIT, graduating in 2028. I enjoy turning messy problems into working Python software, testing how it behaves, and learning why a solution fails.
@@ -10,17 +10,19 @@ I'm a third-year B.Tech student in Computer Science and Engineering (AI & ML) at
 
 **Currently exploring:** applied AI, Telugu-English voice agents, reliable LLM applications, algorithms, and backend engineering.
 
-## Technical toolkit
+## Technical skills
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/MettuSidharth/MettuSidharth/raw/main/assets/technical-toolkit.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://github.com/MettuSidharth/MettuSidharth/raw/main/assets/technical-toolkit-light.svg">
-  <img alt="Technical toolkit: Python, SQL, data structures and algorithms; PyTorch, OpenCV, YOLO, LLMs, RAG, FAISS, FastAPI, Flask, SQLite, Git, GitHub, REST and JSON; growing HTML/CSS, voice agents and LLM evaluation" src="https://github.com/MettuSidharth/MettuSidharth/raw/main/assets/technical-toolkit-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/MettuSidharth/MettuSidharth/raw/main/assets/technical-toolkit.svg?v=2">
+  <source media="(prefers-color-scheme: light)" srcset="https://github.com/MettuSidharth/MettuSidharth/raw/main/assets/technical-toolkit-light.svg?v=2">
+  <img alt="Technical skills: Python, SQL and DSA; project experience in PyTorch, OpenCV, YOLOv8, LLM APIs, RAG, FAISS, FastAPI, Flask, SQLite, Git, REST/JSON and scikit-learn; building proficiency in HTML/CSS, voice AI, LLM evaluation, React Native/Expo, optimization and testing" src="https://github.com/MettuSidharth/MettuSidharth/raw/main/assets/technical-toolkit-light.svg?v=2">
 </picture>
 
 - **Core:** `Python` · `SQL` · `Data structures & algorithms`
-- **Applied in projects:** `Machine learning` · `Computer vision` · `PyTorch` · `OpenCV` · `YOLOv8` · `LLM APIs` · `RAG` · `FAISS` · `FastAPI` · `Flask` · `SQLite` · `Git / GitHub` · `REST / JSON`
-- **Building proficiency:** `HTML / CSS` · `Voice AI` · `LLM evaluation` · `React Native / Expo` (project exposure)
+- **Applied in projects:** `Machine learning` · `Computer vision` · `PyTorch` · `OpenCV` · `YOLOv8` · `LLM APIs` · `RAG` · `FAISS` · `FastAPI` · `Flask` · `SQLite` · `Git / GitHub` · `REST / JSON` · `scikit-learn`
+- **Building proficiency:** `HTML / CSS` · `Voice AI` · `LLM evaluation` · `React Native / Expo` (project exposure) · `Optimization` · `Testing`
+
+[**Portfolio**](https://siddharth-portfolio-concept.giddysunflower17.chatgpt.site) · [LeetCode](https://leetcode.com/u/siddu_mettu/) · [CodeChef](https://www.codechef.com/users/siddu_mettu)
 
 ## Selected work
 
@@ -28,6 +30,7 @@ I'm a third-year B.Tech student in Computer Science and Engineering (AI & ML) at
 | Project | What to look for |
 | :--- | :--- |
 | [**LedgerMatch**](https://github.com/MettuSidharth/LedgerMatch) | Exact-decimal financial reconciliation, graph matching, ambiguity detection and an interactive local demo. |
+| [**WebhookRelay**](https://github.com/MettuSidharth/WebhookRelay) | Durable SQLite delivery, retry policies, idempotency and an interactive fault lab. |
 | [**TrafficIntelligence**](https://github.com/MettuSidharth/TrafficIntelligence) | YOLOv8 + OC-SORT, multi-object tracking and explainable, heuristic traffic analysis. |
 | [**AI Document Chat**](https://github.com/MettuSidharth/AI-Document-Chat-app) | PDF question answering with retrieval, embeddings, FAISS and FastAPI. |
 | [**EmoRemind**](https://github.com/MettuSidharth/EmoRemind) | Mobile reminder prototype exploring personalized motivation, voice interaction and local persistence. |
